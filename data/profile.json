@@ -2,15 +2,11 @@
   "schema": 1,
   "login": "m7md-d",
   "source": "github-graphql",
-  "updatedAt": "2026-11-29T20:26:54+00:00",
-  "from": "2025-11-30",
-  "to": "2026-11-29",
-  "contributions": 1571,
+  "updatedAt": "2026-11-30T08:08:15+00:00",
+  "from": "2025-12-01",
+  "to": "2026-11-30",
+  "contributions": 1568,
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 3
-    },
     {
       "date": "2025-12-01",
       "count": 0
@@ -1466,9 +1462,13 @@
     {
       "date": "2026-11-29",
       "count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0
     }
   ],
-  "commits": 989,
+  "commits": 986,
   "issues": 0,
   "pullRequests": 11,
   "publicRepos": 44,
